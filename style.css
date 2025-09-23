@@ -10,7 +10,7 @@ header {
     background:
         linear-gradient(rgba(0, 0, 0, 0.643), rgba(0, 0, 0, 0.643)),
         /* qaralma dərəcəsi */
-        url('../img/hero-bg.jpg') center/cover no-repeat;
+        url('../img/hero-bg.jpg') 0% 50%/cover no-repeat;
 }
 
 .text-narinci {
